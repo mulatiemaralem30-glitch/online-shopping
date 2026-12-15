@@ -1,8 +1,8 @@
-# 🛍️ Online Shopping – Nova Store
+ 🛍️ Online Shopping – Nova Store
 
-## 📌 Project Overview
+ 📌 Project Overview
 
-**Nova Store** is a simple and responsive online shopping website designed to make shopping easier and more enjoyable. It allows customers to explore different products, search for their favorite items, filter products by category, and add items to a shopping cart.
+Nova Store** is a simple and responsive online shopping website designed to make shopping easier and more enjoyable. It allows customers to explore different products, search for their favorite items, filter products by category, and add items to a shopping cart.
 
 The website provides a clean and modern design with a user-friendly interface. It is built using HTML, CSS, and JavaScript, making it a great example of a front-end e-commerce project.
 
